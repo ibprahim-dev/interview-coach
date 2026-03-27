@@ -73,7 +73,7 @@ Open `http://localhost:3000` 🎉
 ## 👨‍💻 Author
 **Ibrahim Nasr**
 - GitHub: [@ibprahim-dev](https://github.com/ibprahim-dev)
-- LinkedIn: [Connect with me](https://linkedin.com/in/ibrahim-nasr)
+- LinkedIn: [Connect with me](https://www.linkedin.com/in/ibrahim-nasr-845b82234/)
 
 ---
 
